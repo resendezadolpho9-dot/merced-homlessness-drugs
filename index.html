@@ -70,6 +70,10 @@ h2{
     margin-bottom:15px;
 }
 
+h3{
+    margin-top:20px;
+}
+
 ul{
     margin-left:25px;
 }
@@ -120,6 +124,17 @@ footer{
     color:#666;
 }
 
+.figure-caption{
+    background:#f0f0f0;
+    padding:15px;
+    margin-top:10px;
+    border-left:3px solid #004b8d;
+    font-size:12px;
+    line-height:1.5;
+    color:#555;
+    font-style:italic;
+}
+
 .chart-container{
     position:relative;
     height:400px;
@@ -164,7 +179,10 @@ footer{
 <section id="why">
 <h2>Why This Matters</h2>
 
+<figure>
 <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1000&h=400&fit=crop" alt="Community support" class="hero-image">
+<figcaption class="figure-caption"><strong>Figure 1.</strong> Community Support. Community members providing support and assistance. Note. From Community Support [Photograph], by Unsplash, (https://images.unsplash.com/photo-1576091160550-2173dba999ef).</figcaption>
+</figure>
 
 <p>
 Drug addiction and homelessness are major issues in Merced. These
@@ -178,9 +196,12 @@ our community find solutions.
 <section id="drugs">
 <h2>The Drug Crisis</h2>
 
+<figure>
 <img src="https://images.unsplash.com/photo-1631217314830-4ec59b6fef41?w=1000&h=400&fit=crop" alt="Drug crisis awareness" class="hero-image">
+<figcaption class="figure-caption"><strong>Figure 2.</strong> Drug Crisis Awareness. Raising awareness about the dangers of drug addiction. Note. From Drug Crisis Awareness [Photograph], by Unsplash, (https://images.unsplash.com/photo-1631217314830-4ec59b6fef41).</figcaption>
+</figure>
 
-<h3 style="color:#c41e3a; margin-top:20px;">Key Statistics</h3>
+<h3 style="color:#c41e3a;">Key Statistics</h3>
 
 <div class="stats-box">
 <strong>26 Fatal Overdoses</strong> and <strong>49 Non-Fatal Overdoses</strong> in 2024
@@ -197,7 +218,7 @@ our community find solutions.
 <li>Addiction impacts families, healthcare, and public safety.</li>
 </ul>
 
-<h3 style="color:#004b8d; margin-top:25px;">Overdose Deaths Comparison</h3>
+<h3 style="color:#004b8d;">Overdose Deaths Comparison</h3>
 <div class="chart-container">
 <canvas id="overdoseChart"></canvas>
 </div>
@@ -207,9 +228,12 @@ our community find solutions.
 <section id="homelessness">
 <h2>Homelessness Statistics</h2>
 
+<figure>
 <img src="https://i0.wp.com/substackcdn.com/image/fetch/f_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe81f87bd-5c4f-4c58-b654-24b8abdb7469_1600x1200.jpeg?ssl=1" alt="Homelessness in Merced" class="hero-image">
+<figcaption class="figure-caption"><strong>Figure 3.</strong> Homelessness in Merced. Impact of homelessness on the Merced community. Note. From Homelessness Impact [Photograph], Substack, (https://substackcdn.com).</figcaption>
+</figure>
 
-<h3 style="color:#004b8d; margin-top:20px;">2024 Homelessness Data</h3>
+<h3 style="color:#004b8d;">2024 Homelessness Data</h3>
 
 <div class="stats-box">
 <strong>837 People</strong> experienced homelessness in Merced County
@@ -232,12 +256,12 @@ our community find solutions.
 </li>
 </ul>
 
-<h3 style="color:#004b8d; margin-top:25px;">Homelessness Breakdown</h3>
+<h3 style="color:#004b8d;">Homelessness Breakdown</h3>
 <div class="chart-container">
 <canvas id="homelessnessChart"></canvas>
 </div>
 
-<h3 style="color:#004b8d; margin-top:25px;">Common Causes of Homelessness</h3>
+<h3 style="color:#004b8d;">Common Causes of Homelessness</h3>
 <div class="chart-container">
 <canvas id="causesChart"></canvas>
 </div>
@@ -249,18 +273,24 @@ our community find solutions.
 
 <div class="image-grid">
 <div class="image-card">
+<figure>
 <img src="https://images.unsplash.com/photo-1576091160691-112d4ae2fa11?w=400&h=250&fit=crop" alt="Healthcare impact">
-<p>Increased emergency room visits and healthcare costs</p>
+<figcaption class="figure-caption"><strong>Figure 4.</strong> Healthcare Impact. Increased emergency room visits and healthcare costs. Note. From Healthcare [Photograph], by Unsplash, (https://images.unsplash.com/photo-1576091160691-112d4ae2fa11).</figcaption>
+</figure>
 </div>
 
 <div class="image-card">
+<figure>
 <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=250&fit=crop" alt="Public safety">
-<p>Higher costs for police and emergency services</p>
+<figcaption class="figure-caption"><strong>Figure 5.</strong> Public Safety. Higher costs for police and emergency services. Note. From Public Safety [Photograph], by Unsplash, (https://images.unsplash.com/photo-1454165804606-c3d57bc86b40).</figcaption>
+</figure>
 </div>
 
 <div class="image-card">
+<figure>
 <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=400&h=250&fit=crop" alt="Community support">
-<p>Greater demand for shelters and food assistance</p>
+<figcaption class="figure-caption"><strong>Figure 6.</strong> Community Support. Greater demand for shelters and food assistance. Note. From Community Assistance [Photograph], by Unsplash, (https://images.unsplash.com/photo-1469571486292-0ba58a3f068b).</figcaption>
+</figure>
 </div>
 </div>
 
@@ -272,9 +302,12 @@ our community find solutions.
 <li>Families experience emotional and financial stress.</li>
 </ul>
 
-<h3 style="color:#004b8d; margin-top:25px;">Community Impact Overview</h3>
+<h3 style="color:#004b8d;">Community Impact Overview</h3>
 
+<figure>
 <img src="https://kmph.com/resources/media2/16x9/800/400/center/80/a15de02f-46ad-4e07-a2c8-06893341cbd3-Image5.jfif" alt="Merced community impact" class="hero-image">
+<figcaption class="figure-caption"><strong>Figure 7.</strong> Merced Community Impact. Local community response and awareness. Note. From Community Response [Photograph], by KMPH, (https://kmph.com).</figcaption>
+</figure>
 
 <div class="chart-container">
 <canvas id="impactChart"></canvas>
@@ -285,7 +318,10 @@ our community find solutions.
 <section id="solutions">
 <h2>What Can Be Done?</h2>
 
+<figure>
 <img src="https://images.unsplash.com/photo-1559027615-cd2628902d4a?w=1000&h=400&fit=crop" alt="Solutions and hope" class="hero-image">
+<figcaption class="figure-caption"><strong>Figure 8.</strong> Solutions and Hope. Pathways to community support and recovery. Note. From Community Solutions [Photograph], by Unsplash, (https://images.unsplash.com/photo-1559027615-cd2628902d4a).</figcaption>
+</figure>
 
 <ul>
 <li>Expand addiction treatment programs.</li>
@@ -317,6 +353,22 @@ difference. Everyone has a role in creating a healthier community.
 <li>Merced County. (2024). <em>Impact in Merced County (Fentanyl Statistics).</em></li>
 
 <li>Merced County Behavioral Health and Recovery Services. <em>Substance Use Disorder Services.</em></li>
+
+<li>KMPH. (n.d.). [Photograph of community response]. https://kmph.com</li>
+
+<li>Unsplash. (n.d.). Community support [Photograph]. https://images.unsplash.com</li>
+
+<li>Unsplash. (n.d.). Drug crisis awareness [Photograph]. https://images.unsplash.com</li>
+
+<li>Unsplash. (n.d.). Healthcare impact [Photograph]. https://images.unsplash.com</li>
+
+<li>Unsplash. (n.d.). Public safety [Photograph]. https://images.unsplash.com</li>
+
+<li>Unsplash. (n.d.). Community assistance [Photograph]. https://images.unsplash.com</li>
+
+<li>Unsplash. (n.d.). Community solutions [Photograph]. https://images.unsplash.com</li>
+
+<li>Substack. (n.d.). [Photograph of homelessness in Merced]. https://substackcdn.com</li>
 </ul>
 
 </section>
